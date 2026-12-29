@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>琪子AI · QiziAI</title>
+  <meta name="description" content="琪子AI（QiziAI）—— AI Agent 客户端，自带 API Key，数据不出本机。" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1a1a1a;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --card: #f9fafb;
+      --border: #e5e7eb;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.7;
+    }
+    .hero {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 100px 24px 60px;
+      text-align: center;
+    }
+    .hero h1 { font-size: 3rem; margin-bottom: 12px; }
+    .hero .en { color: var(--muted); font-size: 1.1rem; letter-spacing: 2px; margin-bottom: 24px; }
+    .hero p.tagline { font-size: 1.15rem; color: var(--muted); max-width: 520px; margin: 0 auto 36px; }
+    .btn {
+      display: inline-block;
+      padding: 14px 36px;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1.05rem;
+      font-weight: 600;
+      transition: opacity .15s;
+    }
+    .btn:hover { opacity: .85; }
+    .section {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+    .section h2 { font-size: 1.6rem; margin-bottom: 16px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .card h3 { margin-bottom: 8px; font-size: 1rem; }
+    .card p { font-size: .9rem; color: var(--muted); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px;
+      text-align: center;
+      font-size: .85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <h1>琪子AI</h1>
+    <div class="en">QiziAI</div>
+    <p class="tagline">AI Agent 客户端 · 自备 API Key · 数据不出本机</p>
+    <!-- 下载地址：部署后把 GITHUB_USER 换成你的 GitHub 用户名 -->
+    <a class="btn" href="https://github.com/xqdwnb-xq/qiziai-site/releases">下载 QiziAI</a>
+  </section>
+
+  <section class="section">
+    <h2>为什么选琪子AI</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>BYOK 本地密钥</h3>
+        <p>API Key 只保存在你的设备上，请求直达你选择的模型服务商，琪子AI 看不到你的 Key。</p>
+      </div>
+      <div class="card">
+        <h3>Agent 能力</h3>
+        <p>保留完整 Agent 运行时：文件读写、终端执行、浏览器控制、多模型接入。</p>
+      </div>
+      <div class="card">
+        <h3>多端支持</h3>
+        <p>桌面端（Windows / macOS / Linux）、Web 端、CLI 命令行，一套体验。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>隐私承诺</h2>
+    <ul style="color: var(--muted); padding-left: 24px;">
+      <li>你的 API Key 只存在本机系统安全存储（Keychain / Windows Credential Manager / 加密文件）</li>
+      <li>模型请求由客户端直接发给你配置的服务商，不经过任何中间服务器</li>
+      <li>日志、崩溃报告、导出文件中不含 Key</li>
+      <li>随时可在设置中一键清除</li>
+    </ul>
+  </section>
+
+  <footer>
+    琪子AI（QiziAI）· 基于开源项目 ZCode（Apache 2.0）改造 · <a href="https://github.com/zai-org/ZCode" style="color:var(--muted)">上游仓库</a>
+  </footer>
+</body>
+</html>
